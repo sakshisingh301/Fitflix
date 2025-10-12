@@ -21,8 +21,29 @@ def generate_video(request):
     workout_preference = data.get("workout_preference")
     workout_duration = data.get("workout_duration")
     workout_intensity = data.get("workout_intensity")
+    full_prompt = f"""
+    Please generate a personalized workout plan based on the following information:
+    User Request: {user_prompt}
+    Age: {age}
+    Gender: {gender}
+    Height: {height} cm
+    Weight: {weight} kg
+    BMI: {bmi}
+    Fitness Level: {fitness_level}
+    Primary Goal: {primary_goal}
+    Equipment Access: {equipment_access}
+    Workout Preference: {workout_preference}
+    Workout Duration: {workout_duration} minutes
+    Workout Intensity: {workout_intensity}
+    """
+    print("Full prompt to the agent for workout plan :", full_prompt)
     
-    answer = agent.ask(user_prompt)
+
+
+
+
+    
+    answer = agent.ask(full_prompt)
 
     print("Agent response:", answer)
     ##
@@ -30,7 +51,7 @@ def generate_video(request):
     return Response({
         "status": "success",
         "message": "Data received successfully",
-        "received_data": data
+        "received_data": answer
     })
 
 
