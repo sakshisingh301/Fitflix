@@ -1,0 +1,54 @@
+{
+  "workout": [
+    {
+      "exercise_name": "barbell bicep curl",
+      "videos": [
+        {
+          "video_id": "barbell_bicep_curl_3_reps",
+          "video_path": "s3://workouts-list/barbell_bicep_curl_3_reps.mp4",
+          "reps": 3
+        }
+      ]
+    },
+    {
+      "exercise_name": "chest fly",
+      "videos": [
+        {
+          "video_id": "chest_fly_5_reps",
+          "video_path": "s3://workouts-list/chest_fly_5_reps.mp4",
+          "reps": 5
+        }
+      ]
+    },
+    {
+      "exercise_name": "pushups",
+      "videos": [
+        {
+          "video_id": "pushups_5_reps",
+          "video_path": "s3://workouts-list/pushups_5_reps.mp4",
+          "reps": 5
+        }
+      ]
+    },
+    {
+      "exercise_name": "russian twist",
+      "videos": [
+        {
+          "video_id": "russian_twist_5_reps",
+          "video_path": "s3://workouts-list/russian_twist_5_reps.mp4",
+          "reps": 5
+        }
+      ]
+    },
+    {
+      "exercise_name": "shoulder press",
+      "videos": [
+        {
+          "video_id": "shoulder_press_3_reps",
+          "video_path": "s3://workouts-list/shoulder_press_3_reps.mp4",
+          "reps": 3
+        }
+      ]
+    }
+  ]
+}
